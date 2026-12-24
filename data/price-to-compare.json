@@ -1,0 +1,384 @@
+{
+ "verifiedDate": "2026-12-12",
+ "states": [
+  {
+   "state": "Illinois",
+   "source": "Plug In Illinois (Illinois Commerce Commission)",
+   "note": "ComEd’s monthly Purchased Electricity Adjustment sits outside the price to compare — a 3.758¢ charge in November 2026 becomes a 0.542¢ credit in December 2026.",
+   "rows": [
+    [
+     "ComEd",
+     "10.103¢",
+     "Oct 1, 2026 – May 31, 2027"
+    ],
+    [
+     "Ameren Illinois",
+     "10.441¢ (first 800 kWh) · 8.262¢ (above 800 kWh)",
+     "Oct 1, 2026 – May 31, 2027"
+    ]
+   ]
+  },
+  {
+   "state": "Ohio",
+   "source": "Energy Choice Ohio (PUCO)",
+   "rows": [
+    [
+     "AEP Ohio",
+     "10.19¢",
+     "Oct 1 – Dec 31, 2026"
+    ],
+    [
+     "Duke Energy Ohio",
+     "10.49¢",
+     "Dec 1 – Dec 31, 2026"
+    ],
+    [
+     "AES Ohio",
+     "10.86¢",
+     "Jun 1, 2026 – May 31, 2027"
+    ],
+    [
+     "Ohio Edison",
+     "11.07¢",
+     "Oct 1 – Dec 31, 2026"
+    ],
+    [
+     "Illuminating Company",
+     "11.24¢",
+     "Oct 1 – Dec 31, 2026"
+    ],
+    [
+     "Toledo Edison",
+     "11.26¢",
+     "Oct 1 – Dec 31, 2026"
+    ]
+   ]
+  },
+  {
+   "state": "Pennsylvania",
+   "source": "Pennsylvania Public Utility Commission",
+   "note": "Small-business default rates also change December 1 (PECO Rate GS +9.1%; Penn Power +33% or more, per the PUC).",
+   "rows": [
+    [
+     "PECO",
+     "12.965¢",
+     "From Dec 1, 2026"
+    ],
+    [
+     "PECO — small business (Rate GS)",
+     "12.659¢",
+     "Dec 1, 2026 – May 31, 2027"
+    ],
+    [
+     "PPL Electric",
+     "14.428¢",
+     "From Dec 1, 2026"
+    ],
+    [
+     "PPL Electric — commercial",
+     "12.335¢",
+     "Dec 1, 2026 – May 31, 2027"
+    ],
+    [
+     "Duquesne Light",
+     "14.56¢",
+     "From Dec 1, 2026"
+    ],
+    [
+     "Met-Ed",
+     "14.442¢",
+     "From Dec 1, 2026"
+    ],
+    [
+     "Penelec",
+     "13.564¢",
+     "From Dec 1, 2026"
+    ],
+    [
+     "Penn Power",
+     "13.893¢",
+     "From Dec 1, 2026"
+    ],
+    [
+     "West Penn Power",
+     "12.386¢",
+     "From Dec 1, 2026"
+    ],
+    [
+     "UGI Electric",
+     "12.4¢",
+     "From Dec 1, 2026"
+    ]
+   ]
+  },
+  {
+   "state": "New Jersey",
+   "source": "NJ Board of Public Utilities / utility price-to-compare sheets",
+   "note": "PSE&G publishes its price to compare as components rather than a single total, and Atlantic City Electric does not publish a single figure. Large commercial and industrial service (BGS-CIEP) has no per-kWh price — it is hourly energy plus a capacity charge.",
+   "rows": [
+    [
+     "JCP&L — residential",
+     "17.0534¢ (incl. sales tax)",
+     "From Sep 1, 2026"
+    ],
+    [
+     "JCP&L — small commercial (GS)",
+     "15.4271¢ summer · 15.3668¢ winter",
+     "From Sep 1, 2026"
+    ],
+    [
+     "Rockland Electric — Bergen County (SC1)",
+     "12.455¢ summer · 18.425¢ winter (first 600 kWh)",
+     "Jun 1, 2026 – May 31, 2027"
+    ],
+    [
+     "Rockland Electric — Passaic & Sussex (SC1)",
+     "10.646¢ summer · 16.616¢ winter (first 600 kWh)",
+     "Jun 1, 2026 – May 31, 2027"
+    ]
+   ]
+  },
+  {
+   "state": "Delaware",
+   "source": "Delaware Public Service Commission filing",
+   "rows": [
+    [
+     "Delmarva Power — residential",
+     "11.1063¢ summer · 11.4049¢ winter",
+     "From Jun 1, 2026"
+    ]
+   ]
+  },
+  {
+   "state": "Maryland",
+   "source": "Maryland PSC / utility Standard Offer Service tariffs",
+   "rows": [
+    [
+     "BGE — residential",
+     "14.140¢ (incl. Rider 8)",
+     "Oct 1, 2026 – May 31, 2027"
+    ],
+    [
+     "BGE — small commercial (Type I)",
+     "13.102¢",
+     "Oct 1, 2026 – May 31, 2027"
+    ],
+    [
+     "Pepco MD — residential",
+     "14.69¢ (winter)",
+     "Oct 1, 2026 – May 31, 2027"
+    ],
+    [
+     "Pepco MD — small commercial (GS-ND)",
+     "13.71¢",
+     "Oct 1, 2026 – May 31, 2027"
+    ],
+    [
+     "Delmarva MD — residential Total SOS",
+     "11.0569¢ (winter, as printed; transmission billed separately at 2.1361¢)",
+     "Winter 2026–27"
+    ],
+    [
+     "Potomac Edison — residential",
+     "12.433¢",
+     "Through May 31, 2027"
+    ]
+   ]
+  },
+  {
+   "state": "District of Columbia",
+   "source": "Pepco DC Standard Offer Service tariff",
+   "note": "Pepco prints generation, admin and transmission as separate tariff lines; they are shown as printed and are not totalled here.",
+   "rows": [
+    [
+     "Pepco DC — residential generation",
+     "14.795¢",
+     "Winter, Nov 2026 – May 2027"
+    ],
+    [
+     "Pepco DC — residential admin charge",
+     "0.440¢",
+     "Winter, Nov 2026 – May 2027"
+    ],
+    [
+     "Pepco DC — residential transmission",
+     "1.924¢",
+     "Winter, Nov 2026 – May 2027"
+    ]
+   ]
+  },
+  {
+   "state": "New York",
+   "source": "Utility-published supply charges",
+   "note": "New York default supply is a monthly variable charge — every figure is labelled with its month. Con Edison and National Grid publish no single monthly rate.",
+   "rows": [
+    [
+     "Central Hudson",
+     "8.086¢",
+     "From Nov 11, 2026"
+    ],
+    [
+     "Orange & Rockland — Market Supply Charge",
+     "9.657¢",
+     "November 2026"
+    ],
+    [
+     "Orange & Rockland — Merchant Function Charge",
+     "0.428¢",
+     "November 2026"
+    ],
+    [
+     "NYSEG — electric supply cost",
+     "6.8249¢",
+     "November 2026"
+    ],
+    [
+     "NYSEG — Merchant Function Charge",
+     "0.2619¢",
+     "November 2026"
+    ],
+    [
+     "RG&E — electric supply cost",
+     "8.9467¢",
+     "November 2026"
+    ],
+    [
+     "RG&E — Merchant Function Charge",
+     "0.3504¢",
+     "November 2026"
+    ]
+   ]
+  },
+  {
+   "state": "Connecticut",
+   "source": "CT Office of Consumer Counsel / PURA",
+   "note": "Connecticut’s January–June 2027 Standard Service rates have been filed and are awaiting final PURA approval — as filed, Eversource is 14.929¢ and United Illuminating is 15.6542¢ (residential). The current rates run through December 31, 2026.",
+   "rows": [
+    [
+     "Eversource",
+     "11.58¢",
+     "Jul 1 – Dec 31, 2026"
+    ],
+    [
+     "United Illuminating",
+     "11.95¢",
+     "Jul 1 – Dec 31, 2026"
+    ],
+    [
+     "Eversource — as filed, pending final PURA approval",
+     "14.929¢",
+     "Jan 1 – Jun 30, 2027"
+    ],
+    [
+     "United Illuminating — as filed, pending final PURA approval",
+     "15.6542¢ residential · 15.2392¢ small commercial",
+     "Jan 1 – Jun 30, 2027"
+    ]
+   ]
+  },
+  {
+   "state": "Massachusetts",
+   "source": "Mass.gov (DOER / DPU) Basic Service",
+   "rows": [
+    [
+     "National Grid",
+     "17.185¢",
+     "Aug 1, 2026 – Jan 31, 2027"
+    ],
+    [
+     "Eversource East",
+     "17.323¢",
+     "Aug 1, 2026 – Jan 31, 2027"
+    ],
+    [
+     "Eversource West",
+     "15.934¢",
+     "Aug 1, 2026 – Jan 31, 2027"
+    ],
+    [
+     "Unitil",
+     "18.921¢",
+     "Aug 1, 2026 – Jan 31, 2027"
+    ]
+   ]
+  },
+  {
+   "state": "Rhode Island",
+   "source": "Rhode Island Public Utilities Commission",
+   "rows": [
+    [
+     "Rhode Island Energy — residential",
+     "17.029¢",
+     "Oct 1, 2026 – Mar 31, 2027"
+    ],
+    [
+     "Rhode Island Energy — commercial (fixed)",
+     "16.581¢",
+     "Oct 1, 2026 – Mar 31, 2027"
+    ]
+   ]
+  },
+  {
+   "state": "New Hampshire",
+   "source": "New Hampshire Department of Energy",
+   "rows": [
+    [
+     "Liberty Utilities",
+     "15.835¢",
+     "Aug 1, 2026 – Jan 31, 2027"
+    ],
+    [
+     "Unitil",
+     "14.348¢",
+     "Aug 1, 2026 – Jan 31, 2027"
+    ],
+    [
+     "Eversource NH",
+     "14.009¢",
+     "Aug 1, 2026 – Jan 31, 2027"
+    ]
+   ]
+  },
+  {
+   "state": "Maine",
+   "source": "Maine Public Utilities Commission",
+   "note": "Maine’s 2027 Standard Offer takes effect January 1, 2027: Central Maine Power is confirmed at 13.628¢. Versant’s 2027 prices were announced with the PUC’s bid awards — Bangor Hydro District 13.55¢, Maine Public District 15.34¢ — and will replace the 2026 figures above once the PUC posts the final prices.",
+   "rows": [
+    [
+     "Central Maine Power",
+     "12.72¢",
+     "Jan 1 – Dec 31, 2026"
+    ],
+    [
+     "Central Maine Power",
+     "13.628¢",
+     "Jan 1 – Dec 31, 2027"
+    ],
+    [
+     "Versant Power — Bangor Hydro District",
+     "12.95¢",
+     "Jan 1 – Dec 31, 2026"
+    ],
+    [
+     "Versant Power — Maine Public District",
+     "14.87¢",
+     "Jan 1 – Dec 31, 2026"
+    ]
+   ]
+  }
+ ],
+ "statesWithoutDefault": [
+  {
+   "state": "Texas",
+   "note": "Texas has no utility default rate — every customer chooses a retail electricity provider, which is exactly where a broker earns his keep."
+  },
+  {
+   "state": "Michigan",
+   "note": "Michigan electric choice is capped at 10% of load, and no supply-only price to compare is published."
+  },
+  {
+   "state": "Virginia",
+   "note": "Virginia choice is limited to customers over 5 MW and 100%-renewable purchases; no default benchmark rate is published."
+  }
+ ]
+}

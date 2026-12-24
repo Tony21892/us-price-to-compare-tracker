@@ -1,0 +1,57 @@
+state,utility,price_to_compare,effective_period,source,verified_date
+Illinois,ComEd,10.103¢,"Oct 1, 2026 – May 31, 2027",Plug In Illinois (Illinois Commerce Commission),2026-12-12
+Illinois,Ameren Illinois,10.441¢ (first 800 kWh) · 8.262¢ (above 800 kWh),"Oct 1, 2026 – May 31, 2027",Plug In Illinois (Illinois Commerce Commission),2026-12-12
+Ohio,AEP Ohio,10.19¢,"Oct 1 – Dec 31, 2026",Energy Choice Ohio (PUCO),2026-12-12
+Ohio,Duke Energy Ohio,10.49¢,"Dec 1 – Dec 31, 2026",Energy Choice Ohio (PUCO),2026-12-12
+Ohio,AES Ohio,10.86¢,"Jun 1, 2026 – May 31, 2027",Energy Choice Ohio (PUCO),2026-12-12
+Ohio,Ohio Edison,11.07¢,"Oct 1 – Dec 31, 2026",Energy Choice Ohio (PUCO),2026-12-12
+Ohio,Illuminating Company,11.24¢,"Oct 1 – Dec 31, 2026",Energy Choice Ohio (PUCO),2026-12-12
+Ohio,Toledo Edison,11.26¢,"Oct 1 – Dec 31, 2026",Energy Choice Ohio (PUCO),2026-12-12
+Pennsylvania,PECO,12.965¢,"From Dec 1, 2026",Pennsylvania Public Utility Commission,2026-12-12
+Pennsylvania,PECO — small business (Rate GS),12.659¢,"Dec 1, 2026 – May 31, 2027",Pennsylvania Public Utility Commission,2026-12-12
+Pennsylvania,PPL Electric,14.428¢,"From Dec 1, 2026",Pennsylvania Public Utility Commission,2026-12-12
+Pennsylvania,PPL Electric — commercial,12.335¢,"Dec 1, 2026 – May 31, 2027",Pennsylvania Public Utility Commission,2026-12-12
+Pennsylvania,Duquesne Light,14.56¢,"From Dec 1, 2026",Pennsylvania Public Utility Commission,2026-12-12
+Pennsylvania,Met-Ed,14.442¢,"From Dec 1, 2026",Pennsylvania Public Utility Commission,2026-12-12
+Pennsylvania,Penelec,13.564¢,"From Dec 1, 2026",Pennsylvania Public Utility Commission,2026-12-12
+Pennsylvania,Penn Power,13.893¢,"From Dec 1, 2026",Pennsylvania Public Utility Commission,2026-12-12
+Pennsylvania,West Penn Power,12.386¢,"From Dec 1, 2026",Pennsylvania Public Utility Commission,2026-12-12
+Pennsylvania,UGI Electric,12.4¢,"From Dec 1, 2026",Pennsylvania Public Utility Commission,2026-12-12
+New Jersey,JCP&L — residential,17.0534¢ (incl. sales tax),"From Sep 1, 2026",NJ Board of Public Utilities / utility price-to-compare sheets,2026-12-12
+New Jersey,JCP&L — small commercial (GS),15.4271¢ summer · 15.3668¢ winter,"From Sep 1, 2026",NJ Board of Public Utilities / utility price-to-compare sheets,2026-12-12
+New Jersey,Rockland Electric — Bergen County (SC1),12.455¢ summer · 18.425¢ winter (first 600 kWh),"Jun 1, 2026 – May 31, 2027",NJ Board of Public Utilities / utility price-to-compare sheets,2026-12-12
+New Jersey,Rockland Electric — Passaic & Sussex (SC1),10.646¢ summer · 16.616¢ winter (first 600 kWh),"Jun 1, 2026 – May 31, 2027",NJ Board of Public Utilities / utility price-to-compare sheets,2026-12-12
+Delaware,Delmarva Power — residential,11.1063¢ summer · 11.4049¢ winter,"From Jun 1, 2026",Delaware Public Service Commission filing,2026-12-12
+Maryland,BGE — residential,14.140¢ (incl. Rider 8),"Oct 1, 2026 – May 31, 2027",Maryland PSC / utility Standard Offer Service tariffs,2026-12-12
+Maryland,BGE — small commercial (Type I),13.102¢,"Oct 1, 2026 – May 31, 2027",Maryland PSC / utility Standard Offer Service tariffs,2026-12-12
+Maryland,Pepco MD — residential,14.69¢ (winter),"Oct 1, 2026 – May 31, 2027",Maryland PSC / utility Standard Offer Service tariffs,2026-12-12
+Maryland,Pepco MD — small commercial (GS-ND),13.71¢,"Oct 1, 2026 – May 31, 2027",Maryland PSC / utility Standard Offer Service tariffs,2026-12-12
+Maryland,Delmarva MD — residential Total SOS,"11.0569¢ (winter, as printed; transmission billed separately at 2.1361¢)",Winter 2026–27,Maryland PSC / utility Standard Offer Service tariffs,2026-12-12
+Maryland,Potomac Edison — residential,12.433¢,"Through May 31, 2027",Maryland PSC / utility Standard Offer Service tariffs,2026-12-12
+District of Columbia,Pepco DC — residential generation,14.795¢,"Winter, Nov 2026 – May 2027",Pepco DC Standard Offer Service tariff,2026-12-12
+District of Columbia,Pepco DC — residential admin charge,0.440¢,"Winter, Nov 2026 – May 2027",Pepco DC Standard Offer Service tariff,2026-12-12
+District of Columbia,Pepco DC — residential transmission,1.924¢,"Winter, Nov 2026 – May 2027",Pepco DC Standard Offer Service tariff,2026-12-12
+New York,Central Hudson,8.086¢,"From Nov 11, 2026",Utility-published supply charges,2026-12-12
+New York,Orange & Rockland — Market Supply Charge,9.657¢,November 2026,Utility-published supply charges,2026-12-12
+New York,Orange & Rockland — Merchant Function Charge,0.428¢,November 2026,Utility-published supply charges,2026-12-12
+New York,NYSEG — electric supply cost,6.8249¢,November 2026,Utility-published supply charges,2026-12-12
+New York,NYSEG — Merchant Function Charge,0.2619¢,November 2026,Utility-published supply charges,2026-12-12
+New York,RG&E — electric supply cost,8.9467¢,November 2026,Utility-published supply charges,2026-12-12
+New York,RG&E — Merchant Function Charge,0.3504¢,November 2026,Utility-published supply charges,2026-12-12
+Connecticut,Eversource,11.58¢,"Jul 1 – Dec 31, 2026",CT Office of Consumer Counsel / PURA,2026-12-12
+Connecticut,United Illuminating,11.95¢,"Jul 1 – Dec 31, 2026",CT Office of Consumer Counsel / PURA,2026-12-12
+Connecticut,"Eversource — as filed, pending final PURA approval",14.929¢,"Jan 1 – Jun 30, 2027",CT Office of Consumer Counsel / PURA,2026-12-12
+Connecticut,"United Illuminating — as filed, pending final PURA approval",15.6542¢ residential · 15.2392¢ small commercial,"Jan 1 – Jun 30, 2027",CT Office of Consumer Counsel / PURA,2026-12-12
+Massachusetts,National Grid,17.185¢,"Aug 1, 2026 – Jan 31, 2027",Mass.gov (DOER / DPU) Basic Service,2026-12-12
+Massachusetts,Eversource East,17.323¢,"Aug 1, 2026 – Jan 31, 2027",Mass.gov (DOER / DPU) Basic Service,2026-12-12
+Massachusetts,Eversource West,15.934¢,"Aug 1, 2026 – Jan 31, 2027",Mass.gov (DOER / DPU) Basic Service,2026-12-12
+Massachusetts,Unitil,18.921¢,"Aug 1, 2026 – Jan 31, 2027",Mass.gov (DOER / DPU) Basic Service,2026-12-12
+Rhode Island,Rhode Island Energy — residential,17.029¢,"Oct 1, 2026 – Mar 31, 2027",Rhode Island Public Utilities Commission,2026-12-12
+Rhode Island,Rhode Island Energy — commercial (fixed),16.581¢,"Oct 1, 2026 – Mar 31, 2027",Rhode Island Public Utilities Commission,2026-12-12
+New Hampshire,Liberty Utilities,15.835¢,"Aug 1, 2026 – Jan 31, 2027",New Hampshire Department of Energy,2026-12-12
+New Hampshire,Unitil,14.348¢,"Aug 1, 2026 – Jan 31, 2027",New Hampshire Department of Energy,2026-12-12
+New Hampshire,Eversource NH,14.009¢,"Aug 1, 2026 – Jan 31, 2027",New Hampshire Department of Energy,2026-12-12
+Maine,Central Maine Power,12.72¢,"Jan 1 – Dec 31, 2026",Maine Public Utilities Commission,2026-12-12
+Maine,Central Maine Power,13.628¢,"Jan 1 – Dec 31, 2027",Maine Public Utilities Commission,2026-12-12
+Maine,Versant Power — Bangor Hydro District,12.95¢,"Jan 1 – Dec 31, 2026",Maine Public Utilities Commission,2026-12-12
+Maine,Versant Power — Maine Public District,14.87¢,"Jan 1 – Dec 31, 2026",Maine Public Utilities Commission,2026-12-12
